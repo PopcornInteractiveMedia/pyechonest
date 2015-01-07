@@ -38,3 +38,5 @@ nosetests.xml
 # IntelliJ IDEA
 .idea
 *.iml
+config.bat
+node_modules
